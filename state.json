@@ -1,9 +1,44 @@
 {
   "items": {
+    "7208512389310": {
+      "first_alerted": "2026-12-21",
+      "missing_since": null,
+      "title": "Love the Earth Book"
+    },
+    "7208526872766": {
+      "first_alerted": "2026-12-21",
+      "missing_since": null,
+      "title": "A Smart Girl’s Guide: Understanding Families"
+    },
+    "7208534802622": {
+      "first_alerted": "2026-12-21",
+      "missing_since": null,
+      "title": "A Smart Girl's Guide: Race & Inclusion Book"
+    },
     "7208558526654": {
       "first_alerted": "2026-11-13",
-      "missing_since": null,
+      "missing_since": "2026-12-21",
       "title": "Corinne to the Rescue Book 2"
+    },
+    "7208559313086": {
+      "first_alerted": "2026-12-21",
+      "missing_since": null,
+      "title": "Let's Celebrate! The Ultimate Party Guide for Girls Book"
+    },
+    "7356994257086": {
+      "first_alerted": "2026-12-21",
+      "missing_since": null,
+      "title": "Claudie's™ Dress-Up Accessory Set for 18-inch Dolls (Historical Characters)"
+    },
+    "7718198411454": {
+      "first_alerted": "2026-12-21",
+      "missing_since": null,
+      "title": "American Girl® x NFL New Orleans Saints Fan Outfit & Accessories for 18-inch Dolls"
+    },
+    "7718201524414": {
+      "first_alerted": "2026-12-21",
+      "missing_since": null,
+      "title": "American Girl® x NFL Los Angeles Chargers Fan Outfit & Accessories for 18-inch Dolls"
     }
   },
   "last_heartbeat": "2026-12-21"
